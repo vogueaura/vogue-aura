@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vogue Aura | Luxury Fashion</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Swiper Carousel CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="carousel.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">VOGUE AURA</div>
+        <ul class="nav-links">
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#trending">Trending</a></li>
+            <li><a href="#lookbook">Lookbook</a></li>
+            <li><a href="#quiz">Style Quiz</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="icon-btn" aria-label="Search">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </button>
+            <button class="icon-btn" id="cartBtn" aria-label="Cart">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                <span class="cart-badge">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart icon-btn" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-items">
+            <p>Your shopping cart is currently empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span>$0.00</span>
+            </div>
+            <button class="btn-checkout">Checkout Securely</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg image-placeholder" style="background-color: #e8e6e1; color: rgba(0,0,0,0.1); font-size: 8rem; letter-spacing: -5px; line-height: 0.8; text-align: left; padding-left: 2rem;">
+            VOGUE<br>AURA
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Elegance Redefined</h1>
+            <p class="hero-subtitle">The New Spring/Summer Collection</p>
+            <button class="btn-primary">Explore Collection</button>
+        </div>
+    </header>
+
+    <!-- Trending Section -->
+    <section class="section container" id="trending">
+        <h2 class="section-title">Trending Now</h2>
+        <div class="grid-3">
+            <!-- Product 1 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <div class="image-placeholder" style="background-color: #f4f4f4;">Minimalist Leather Handbag</div>
+                    <div class="quick-add">Quick Add +</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Accessories</div>
+                    <h3 class="product-name">Aura Leather Tote</h3>
+                    <div class="product-price">$850.00</div>
+                </div>
+            </article>
+            
+            <!-- Product 2 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <div class="image-placeholder" style="background-color: #f8f6f0;">Elegant High Heels</div>
+                    <div class="quick-add">Quick Add +</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Footwear</div>
+                    <h3 class="product-name">Satin Evening Pumps</h3>
+                    <div class="product-price">$590.00</div>
+                </div>
+            </article>
+            
+            <!-- Product 3 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <div class="image-placeholder" style="background-color: #f0f0f0;">Gold Geometric Necklace</div>
+                    <div class="quick-add">Quick Add +</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Jewelry</div>
+                    <h3 class="product-name">Geometric Gold Pendant</h3>
+                    <div class="product-price">$1,200.00</div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Featured Footwear (Carousel) -->
+    <section class="section container co-carousel-section" id="featured-footwear">
+        <div class="co-background co-background--style-0"></div>
+        <div class="co-background co-background--style-1"></div>
+        <div class="co-background co-background--style-2"></div>
+        <div class="co-background co-background--style-3"></div>
+        
+        <h2 class="section-title">Featured Footwear</h2>
+        
+        <div class="co-carousel-wrap">
+          <div class="swiper co-carousel">
+            <div class="swiper-wrapper">
+              <!-- Slides -->
+              <div class="swiper-slide co-carousel__slide">
+                <div class="co-card">
+                  <div class="co-card__shoe">
+                    <img class="co-card__shoe-img" src="https://codocular.com/lab/swiper-carousel/nike1.85b9a747.png" alt="" />
+                    <span class="co-card__shoe-shadow"></span>
+                  </div>
+                  <div class="co-card__info">
+                    <div class="co-card__collection text-mask"><span>Men's Original</span></div>
+                    <div class="co-card__title text-mask"><span>Nike Air Force</span></div>
+                    <div class="co-card__price text-mask"><span>$150.00</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide co-carousel__slide">
+                <div class="co-card co-card--style-1">
+                  <div class="co-card__shoe">
+                    <img class="co-card__shoe-img" src="https://codocular.com/lab/swiper-carousel/nike2.3412fa36.png" alt="" />
+                    <span class="co-card__shoe-shadow"></span>
+                  </div>
+                  <div class="co-card__info">
+                    <div class="co-card__collection text-mask"><span>Jordans</span></div>
+                    <div class="co-card__title text-mask"><span>Nike Air Jordan</span></div>
+                    <div class="co-card__price text-mask"><span>$249.99</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide co-carousel__slide">
+                <div class="co-card co-card--style-2">
+                  <div class="co-card__shoe">
+                    <img class="co-card__shoe-img" src="https://codocular.com/lab/swiper-carousel/nike3.14907490.png" alt="" />
+                    <span class="co-card__shoe-shadow"></span>
+                  </div>
+                  <div class="co-card__info">
+                    <div class="co-card__collection text-mask"><span>Purple Rain</span></div>
+                    <div class="co-card__title text-mask"><span>Nike Air Max</span></div>
+                    <div class="co-card__price text-mask"><span>$150.00</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide co-carousel__slide">
+                <div class="co-card co-card--style-3">
+                  <div class="co-card__shoe">
+                    <img class="co-card__shoe-img" src="https://codocular.com/lab/swiper-carousel/nike4.62fca82d.png" alt="" />
+                    <span class="co-card__shoe-shadow"></span>
+                  </div>
+                  <div class="co-card__info">
+                    <div class="co-card__collection text-mask"><span>Men's Original</span></div>
+                    <div class="co-card__title text-mask"><span>Nike Air Force</span></div>
+                    <div class="co-card__price text-mask"><span>$150.00</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="co-carousel__nav-buttons">
+            <div class="co-carousel__nav-button prev"><span>Prev</span></div>
+            <div class="co-carousel__nav-button next"><span>Next</span></div>
+          </div>
+        </div>
+    </section>
+
+    <!-- Shop The Look -->
+    <section class="lookbook-section" id="lookbook">
+        <div class="container">
+            <h2 class="section-title">Shop The Look</h2>
+            <div class="lookbook-grid">
+                <div class="lookbook-image-container">
+                    <div class="image-placeholder" style="height: 100%; width: 100%; background-color: #e0ddd8;">
+                        Winter Editorial Shot
+                    </div>
+                    <!-- Hotspots -->
+                    <div class="hotspot" style="top: 30%; left: 45%;">
+                        <div class="hotspot-tooltip">Cashmere Coat<br><b>$1,450</b></div>
+                    </div>
+                    <div class="hotspot" style="top: 60%; left: 55%;">
+                        <div class="hotspot-tooltip">Silk Trousers<br><b>$680</b></div>
+                    </div>
+                </div>
+                <div class="lookbook-content">
+                    <h3 style="font-family: var(--font-heading); font-size: 2rem; margin-bottom: var(--spacing-3);">The Parisian Winter</h3>
+                    <p style="color: var(--color-text-muted); margin-bottom: var(--spacing-4);">Embrace the chill with our curated winter look. Featuring sustainably sourced cashmere and pure silk tailoring for effortless sophistication.</p>
+                    <button class="btn-primary">Add Full Look to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Style Quiz -->
+    <section class="quiz-section" id="quiz">
+        <div class="container quiz-container">
+            <h2 class="section-title">Discover Your Aesthetic</h2>
+            <p style="margin-bottom: var(--spacing-4);">Not sure where to start? Take our AI-powered style quiz to receive a personalized curation of pieces that match your unique taste and lifestyle.</p>
+            <button class="quiz-btn" id="startQuizBtn">Take The Quiz</button>
+            
+            <!-- Quiz UI (Hidden by default) -->
+            <div id="quizUI" style="display: none; margin-top: var(--spacing-5); padding: var(--spacing-4); border: 1px solid rgba(255,255,255,0.2);">
+                <h3 style="font-family: var(--font-heading); margin-bottom: var(--spacing-3);" id="quizQuestion">Question 1: What is your go-to weekend outfit?</h3>
+                <div style="display: flex; gap: var(--spacing-2); justify-content: center; flex-wrap: wrap;">
+                    <button class="quiz-btn" style="font-size: 0.8rem;" onclick="nextQuizStep()">Tailored & Sharp</button>
+                    <button class="quiz-btn" style="font-size: 0.8rem;" onclick="nextQuizStep()">Relaxed Minimalism</button>
+                    <button class="quiz-btn" style="font-size: 0.8rem;" onclick="nextQuizStep()">Bold & Avant-Garde</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section container">
+        <h2 class="section-title">The Vogue Aura Experience</h2>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"The quality of the cashmere coat is simply unmatched. It falls beautifully and feels incredibly luxurious."</p>
+                <div class="review-author">— Eleanor R.</div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"I used the style quiz and it perfectly captured my aesthetic. The silk trousers are now my wardrobe staple."</p>
+                <div class="review-author">— Sarah J.</div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Exquisite packaging and even better products. The leather tote is a masterpiece of minimalist design."</p>
+                <div class="review-author">— Madeleine T.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">VOGUE AURA</div>
+                    <p style="color: #ccc; font-size: 0.9rem; max-width: 300px;">Curating modern luxury for the sophisticated individual. Sustainably crafted, beautifully designed.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Ready to Wear</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Jewelry</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Assistance</h4>
+                    <ul>
+                        <li><a href="#">Client Services</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Care Guide</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Vogue Aura. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- App Logic -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="app.js"></script>
+    <script src="carousel.js"></script>
+</body>
+</html>
