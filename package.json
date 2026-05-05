@@ -1,0 +1,32 @@
+{
+  "name": "vogue-aura",
+  "version": "1.0.0",
+  "description": "Vogue Aura - Luxury Fashion Website",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild speed-insights.js --bundle --outfile=dist/speed-insights.bundle.js --format=esm",
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vogueaura/vogue-aura.git"
+  },
+  "keywords": [
+    "fashion",
+    "luxury",
+    "ecommerce"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vogueaura/vogue-aura/issues"
+  },
+  "homepage": "https://github.com/vogueaura/vogue-aura#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
